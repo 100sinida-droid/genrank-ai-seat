@@ -1,0 +1,15 @@
+{
+  "name": "genrank-ai-seat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI의 자리 — find your brand's seat in AI recommendations (GenRank.com API v2)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "test": "node --test tests/",
+    "demo": "python3 scripts/build_demo.py"
+  }
+}

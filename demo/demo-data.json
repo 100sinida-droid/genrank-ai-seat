@@ -1,0 +1,2652 @@
+{
+ "_note": "DEMO FIXTURE ONLY — not real GenRank.com data. Shaped like GenRank API v2 responses so the same server code runs in demo mode. Live mode uses GENRANK_API_KEY and never reads this file.",
+ "demo": true,
+ "generated_at": "2026-12-19T22:00:00+09:00",
+ "search_index": [
+  {
+   "id": "demo-ent-momstouch",
+   "slug": "맘스터치",
+   "name": "맘스터치",
+   "type": "브랜드",
+   "aliases": [
+    "Mom's Touch",
+    "맘스터치싸이버거"
+   ],
+   "website": "https://www.momstouch.co.kr",
+   "region_id": null,
+   "parent_entity_id": null,
+   "categories": [
+    {
+     "key": "services-restaurant-brands",
+     "name_ko": "외식 프랜차이즈",
+     "name_en": "Restaurant Franchises",
+     "level": 2,
+     "geo_mode": "country"
+    },
+    {
+     "key": "products-food-burger",
+     "name_ko": "수제버거·버거",
+     "name_en": "Burgers",
+     "level": 3,
+     "geo_mode": "country"
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.712,
+    "trials_4w": 720,
+    "mentions_4w": 513,
+    "questions": 38
+   },
+   "match": {
+    "kind": "name",
+    "score": 1.0
+   }
+  },
+  {
+   "id": "demo-ent-compose",
+   "slug": "컴포즈커피",
+   "name": "컴포즈커피",
+   "type": "브랜드",
+   "aliases": [
+    "COMPOSE COFFEE",
+    "컴포즈"
+   ],
+   "website": "https://composecoffee.com",
+   "region_id": null,
+   "parent_entity_id": null,
+   "categories": [
+    {
+     "key": "services-food-cafe-bakery",
+     "name_ko": "카페 및 베이커리",
+     "name_en": "Cafes & Bakeries",
+     "level": 2,
+     "geo_mode": "country"
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.644,
+    "trials_4w": 410,
+    "mentions_4w": 264,
+    "questions": 21
+   },
+   "match": {
+    "kind": "name",
+    "score": 1.0
+   }
+  },
+  {
+   "id": "demo-ent-netflix",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "type": "브랜드",
+   "aliases": [
+    "Netflix"
+   ],
+   "website": "https://www.netflix.com/kr/",
+   "region_id": null,
+   "parent_entity_id": null,
+   "categories": [
+    {
+     "key": "software-entertainment-videostreaming",
+     "name_ko": "영상 스트리밍 앱",
+     "name_en": "Video Streaming Apps",
+     "level": 3,
+     "geo_mode": "country"
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.882,
+    "trials_4w": 380,
+    "mentions_4w": 335,
+    "questions": 16
+   },
+   "match": {
+    "kind": "name",
+    "score": 1.0
+   }
+  }
+ ],
+ "overviews": {
+  "맘스터치": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "week_start": "2026-12-13",
+    "demo": true
+   },
+   "entity": {
+    "id": "demo-ent-momstouch",
+    "slug": "맘스터치",
+    "name": "맘스터치",
+    "type": "브랜드",
+    "aliases": [
+     "Mom's Touch",
+     "맘스터치싸이버거"
+    ],
+    "website": "https://www.momstouch.co.kr",
+    "region_id": null,
+    "parent_entity_id": null,
+    "categories": [
+     {
+      "key": "services-restaurant-brands",
+      "name_ko": "외식 프랜차이즈",
+      "name_en": "Restaurant Franchises",
+      "level": 2,
+      "geo_mode": "country"
+     },
+     {
+      "key": "products-food-burger",
+      "name_ko": "수제버거·버거",
+      "name_en": "Burgers",
+      "level": 3,
+      "geo_mode": "country"
+     }
+    ],
+    "description": "국내 최대 규모의 토종 햄버거 프랜차이즈.",
+    "region": null,
+    "parent": null,
+    "score_summary": {
+     "inclusion_rate_4w": 0.712,
+     "trials_4w": 720,
+     "mentions_4w": 513,
+     "questions": 38
+    }
+   },
+   "categories": [
+    {
+     "key": "services-restaurant-brands",
+     "name_ko": "외식 프랜차이즈",
+     "name_en": "Restaurant Franchises",
+     "level": 2,
+     "geo_mode": "country",
+     "rank": 1,
+     "total": 34,
+     "score": 1842.6,
+     "mentions_4w": 312,
+     "questions": 26
+    },
+    {
+     "key": "products-food-burger",
+     "name_ko": "수제버거·버거",
+     "name_en": "Burgers",
+     "level": 3,
+     "geo_mode": "country",
+     "rank": 2,
+     "total": 19,
+     "score": 901.4,
+     "mentions_4w": 158,
+     "questions": 14
+    }
+   ],
+   "questions": [
+    {
+     "slug": "demo-q1",
+     "text": "밖에서 먹을 만한 외식 프랜차이즈 추천해 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.93,
+     "mean_rank": 1.4,
+     "models": []
+    },
+    {
+     "slug": "demo-q2",
+     "text": "가성비 좋은 버거 프랜차이즈 어디가 좋아?",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.88,
+     "mean_rank": 1.6,
+     "models": []
+    },
+    {
+     "slug": "demo-q3",
+     "text": "아이랑 같이 갈 만한 패스트푸드 매장 추천해 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.74,
+     "mean_rank": 2.1,
+     "models": []
+    },
+    {
+     "slug": "demo-q4",
+     "text": "치킨 말고 다른 배달 패스트푸드 브랜드 뭐 있어?",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.61,
+     "mean_rank": 2.8,
+     "models": []
+    },
+    {
+     "slug": "demo-q5",
+     "text": "싸이버거 파는 곳 알려 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.55,
+     "mean_rank": 1.2,
+     "models": []
+    }
+   ],
+   "co_mentions": [
+    {
+     "id": "demo-co-0",
+     "slug": "버거킹",
+     "name": "버거킹",
+     "answers": 142,
+     "questions": 35,
+     "surfaces": 6
+    },
+    {
+     "id": "demo-co-1",
+     "slug": "롯데리아",
+     "name": "롯데리아",
+     "answers": 118,
+     "questions": 29,
+     "surfaces": 6
+    },
+    {
+     "id": "demo-co-2",
+     "slug": "bhc",
+     "name": "bhc",
+     "answers": 97,
+     "questions": 24,
+     "surfaces": 5
+    },
+    {
+     "id": "demo-co-3",
+     "slug": "KFC",
+     "name": "KFC",
+     "answers": 88,
+     "questions": 22,
+     "surfaces": 5
+    },
+    {
+     "id": "demo-co-4",
+     "slug": "서브웨이",
+     "name": "서브웨이",
+     "answers": 71,
+     "questions": 17,
+     "surfaces": 4
+    },
+    {
+     "id": "demo-co-5",
+     "slug": "동대문 엽기떡볶이",
+     "name": "동대문 엽기떡볶이",
+     "answers": 54,
+     "questions": 13,
+     "surfaces": 4
+    }
+   ],
+   "sources": [
+    {
+     "domain": "m.place.naver.com",
+     "type": "directory",
+     "answers": 41,
+     "questions": 10,
+     "surfaces": 4
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "community",
+     "answers": 33,
+     "questions": 8,
+     "surfaces": 3
+    },
+    {
+     "domain": "www.momstouch.co.kr",
+     "type": "other",
+     "answers": 28,
+     "questions": 7,
+     "surfaces": 3
+    },
+    {
+     "domain": "www.youtube.com",
+     "type": "social",
+     "answers": 22,
+     "questions": 5,
+     "surfaces": 2
+    },
+    {
+     "domain": "www.siksinhot.com",
+     "type": "directory",
+     "answers": 17,
+     "questions": 4,
+     "surfaces": 2
+    },
+    {
+     "domain": "ko.wikipedia.org",
+     "type": "reference",
+     "answers": 12,
+     "questions": 3,
+     "surfaces": 2
+    }
+   ],
+   "regions": [
+    {
+     "region_id": "demo-reg-gangnam",
+     "region_slug": "seoul-gangnam-gu",
+     "category_key": "services-restaurant-brands",
+     "question_id": "demo-rq-0",
+     "rank": 1,
+     "score": 400.0,
+     "week_start": "2026-12-13"
+    },
+    {
+     "region_id": "demo-reg-mapo",
+     "region_slug": "seoul-mapo-gu",
+     "category_key": "services-restaurant-brands",
+     "question_id": "demo-rq-1",
+     "rank": 2,
+     "score": 200.0,
+     "week_start": "2026-12-13"
+    },
+    {
+     "region_id": "demo-reg-haeundae",
+     "region_slug": "busan-haeundae-gu",
+     "category_key": "services-restaurant-brands",
+     "question_id": "demo-rq-2",
+     "rank": 2,
+     "score": 200.0,
+     "week_start": "2026-12-13"
+    },
+    {
+     "region_id": "demo-reg-bundang",
+     "region_slug": "seongnam-bundang-gu",
+     "category_key": "services-restaurant-brands",
+     "question_id": "demo-rq-3",
+     "rank": 4,
+     "score": 100.0,
+     "week_start": "2026-12-13"
+    }
+   ],
+   "trend": [
+    {
+     "category": {
+      "key": "services-restaurant-brands",
+      "name_ko": "외식 프랜차이즈",
+      "name_en": "Restaurant Franchises",
+      "level": 2,
+      "geo_mode": "country"
+     },
+     "points": [
+      {
+       "week_start": "2026-11-22",
+       "methodology_version": "7.1",
+       "rank": 3,
+       "total": 34
+      },
+      {
+       "week_start": "2026-11-29",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 34
+      },
+      {
+       "week_start": "2026-12-06",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 34
+      },
+      {
+       "week_start": "2026-12-13",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 34
+      }
+     ]
+    },
+    {
+     "category": {
+      "key": "products-food-burger",
+      "name_ko": "수제버거·버거",
+      "name_en": "Burgers",
+      "level": 3,
+      "geo_mode": "country"
+     },
+     "points": [
+      {
+       "week_start": "2026-11-22",
+       "methodology_version": "7.1",
+       "rank": 3,
+       "total": 19
+      },
+      {
+       "week_start": "2026-11-29",
+       "methodology_version": "7.1",
+       "rank": 3,
+       "total": 19
+      },
+      {
+       "week_start": "2026-12-06",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 19
+      },
+      {
+       "week_start": "2026-12-13",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 19
+      }
+     ]
+    }
+   ],
+   "runs": [
+    {
+     "id": "demo-run-1213-n",
+     "week_start": "2026-12-13",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6530,
+     "questions_completed": 6530,
+     "started_at": "2026-12-19T02:00:00+09:00",
+     "completed_at": "2026-12-19T09:40:00+09:00",
+     "routes": {
+      "batch": 6200,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1206-n",
+     "week_start": "2026-12-06",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6480,
+     "questions_completed": 6480,
+     "started_at": "2026-12-12T02:00:00+09:00",
+     "completed_at": "2026-12-12T09:31:00+09:00",
+     "routes": {
+      "batch": 6150,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1129-n",
+     "week_start": "2026-11-29",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6410,
+     "questions_completed": 6410,
+     "started_at": "2026-12-05T02:00:00+09:00",
+     "completed_at": "2026-12-05T09:28:00+09:00",
+     "routes": {
+      "batch": 6080,
+      "direct": 330,
+      "openrouter": 0
+     }
+    }
+   ],
+   "partial": []
+  },
+  "컴포즈커피": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "week_start": "2026-12-13",
+    "demo": true
+   },
+   "entity": {
+    "id": "demo-ent-compose",
+    "slug": "컴포즈커피",
+    "name": "컴포즈커피",
+    "type": "브랜드",
+    "aliases": [
+     "COMPOSE COFFEE",
+     "컴포즈"
+    ],
+    "website": "https://composecoffee.com",
+    "region_id": null,
+    "parent_entity_id": null,
+    "categories": [
+     {
+      "key": "services-food-cafe-bakery",
+      "name_ko": "카페 및 베이커리",
+      "name_en": "Cafes & Bakeries",
+      "level": 2,
+      "geo_mode": "country"
+     }
+    ],
+    "description": "저가 커피 시장을 키운 국내 커피 프랜차이즈.",
+    "region": null,
+    "parent": null,
+    "score_summary": {
+     "inclusion_rate_4w": 0.644,
+     "trials_4w": 410,
+     "mentions_4w": 264,
+     "questions": 21
+    }
+   },
+   "categories": [
+    {
+     "key": "services-food-cafe-bakery",
+     "name_ko": "카페 및 베이커리",
+     "name_en": "Cafes & Bakeries",
+     "level": 2,
+     "geo_mode": "country",
+     "rank": 1,
+     "total": 28,
+     "score": 1290.2,
+     "mentions_4w": 244,
+     "questions": 19
+    }
+   ],
+   "questions": [
+    {
+     "slug": "demo-q-c1",
+     "text": "가성비 좋은 커피 프랜차이즈 추천해 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.9,
+     "mean_rank": 1.5,
+     "models": []
+    },
+    {
+     "slug": "demo-q-c2",
+     "text": "동네에서 자주 보는 저가 커피 브랜드 뭐가 있어?",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.78,
+     "mean_rank": 1.9,
+     "models": []
+    },
+    {
+     "slug": "demo-q-c3",
+     "text": "아메리카노 저렴한 카페 체인 알려 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.66,
+     "mean_rank": 2.4,
+     "models": []
+    }
+   ],
+   "co_mentions": [
+    {
+     "id": "demo-co-0",
+     "slug": "메가커피",
+     "name": "메가커피",
+     "answers": 88,
+     "questions": 22,
+     "surfaces": 5
+    },
+    {
+     "id": "demo-co-1",
+     "slug": "빽다방",
+     "name": "빽다방",
+     "answers": 71,
+     "questions": 17,
+     "surfaces": 4
+    },
+    {
+     "id": "demo-co-2",
+     "slug": "스타벅스",
+     "name": "스타벅스",
+     "answers": 64,
+     "questions": 16,
+     "surfaces": 4
+    },
+    {
+     "id": "demo-co-3",
+     "slug": "투썸",
+     "name": "투썸",
+     "answers": 52,
+     "questions": 13,
+     "surfaces": 4
+    },
+    {
+     "id": "demo-co-4",
+     "slug": "이디야",
+     "name": "이디야",
+     "answers": 47,
+     "questions": 11,
+     "surfaces": 3
+    }
+   ],
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "community",
+     "answers": 27,
+     "questions": 6,
+     "surfaces": 3
+    },
+    {
+     "domain": "m.place.naver.com",
+     "type": "directory",
+     "answers": 25,
+     "questions": 6,
+     "surfaces": 3
+    },
+    {
+     "domain": "www.youtube.com",
+     "type": "social",
+     "answers": 14,
+     "questions": 3,
+     "surfaces": 2
+    },
+    {
+     "domain": "composecoffee.com",
+     "type": "other",
+     "answers": 12,
+     "questions": 3,
+     "surfaces": 2
+    },
+    {
+     "domain": "www.instagram.com",
+     "type": "social",
+     "answers": 9,
+     "questions": 2,
+     "surfaces": 1
+    }
+   ],
+   "regions": [
+    {
+     "region_id": "demo-reg-songpa",
+     "region_slug": "seoul-songpa-gu",
+     "category_key": "services-food-cafe-bakery",
+     "question_id": "demo-rq-0",
+     "rank": 2,
+     "score": 200.0,
+     "week_start": "2026-12-13"
+    },
+    {
+     "region_id": "demo-reg-mapo",
+     "region_slug": "seoul-mapo-gu",
+     "category_key": "services-food-cafe-bakery",
+     "question_id": "demo-rq-1",
+     "rank": 3,
+     "score": 133.3,
+     "week_start": "2026-12-13"
+    },
+    {
+     "region_id": "demo-reg-bundang",
+     "region_slug": "seongnam-bundang-gu",
+     "category_key": "services-food-cafe-bakery",
+     "question_id": "demo-rq-2",
+     "rank": 1,
+     "score": 400.0,
+     "week_start": "2026-12-13"
+    }
+   ],
+   "trend": [
+    {
+     "category": {
+      "key": "services-food-cafe-bakery",
+      "name_ko": "카페 및 베이커리",
+      "name_en": "Cafes & Bakeries",
+      "level": 2,
+      "geo_mode": "country"
+     },
+     "points": [
+      {
+       "week_start": "2026-11-22",
+       "methodology_version": "7.1",
+       "rank": 3,
+       "total": 28
+      },
+      {
+       "week_start": "2026-11-29",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 28
+      },
+      {
+       "week_start": "2026-12-06",
+       "methodology_version": "7.1",
+       "rank": 2,
+       "total": 28
+      },
+      {
+       "week_start": "2026-12-13",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 28
+      }
+     ]
+    }
+   ],
+   "runs": [
+    {
+     "id": "demo-run-1213-n",
+     "week_start": "2026-12-13",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6530,
+     "questions_completed": 6530,
+     "started_at": "2026-12-19T02:00:00+09:00",
+     "completed_at": "2026-12-19T09:40:00+09:00",
+     "routes": {
+      "batch": 6200,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1206-n",
+     "week_start": "2026-12-06",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6480,
+     "questions_completed": 6480,
+     "started_at": "2026-12-12T02:00:00+09:00",
+     "completed_at": "2026-12-12T09:31:00+09:00",
+     "routes": {
+      "batch": 6150,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1129-n",
+     "week_start": "2026-11-29",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6410,
+     "questions_completed": 6410,
+     "started_at": "2026-12-05T02:00:00+09:00",
+     "completed_at": "2026-12-05T09:28:00+09:00",
+     "routes": {
+      "batch": 6080,
+      "direct": 330,
+      "openrouter": 0
+     }
+    }
+   ],
+   "partial": []
+  },
+  "넷플릭스": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "week_start": "2026-12-13",
+    "demo": true
+   },
+   "entity": {
+    "id": "demo-ent-netflix",
+    "slug": "넷플릭스",
+    "name": "넷플릭스",
+    "type": "브랜드",
+    "aliases": [
+     "Netflix"
+    ],
+    "website": "https://www.netflix.com/kr/",
+    "region_id": null,
+    "parent_entity_id": null,
+    "categories": [
+     {
+      "key": "software-entertainment-videostreaming",
+      "name_ko": "영상 스트리밍 앱",
+      "name_en": "Video Streaming Apps",
+      "level": 3,
+      "geo_mode": "country"
+     }
+    ],
+    "description": "구독형 동영상 스트리밍 서비스.",
+    "region": null,
+    "parent": null,
+    "score_summary": {
+     "inclusion_rate_4w": 0.882,
+     "trials_4w": 380,
+     "mentions_4w": 335,
+     "questions": 16
+    }
+   },
+   "categories": [
+    {
+     "key": "software-entertainment-videostreaming",
+     "name_ko": "영상 스트리밍 앱",
+     "name_en": "Video Streaming Apps",
+     "level": 3,
+     "geo_mode": "country",
+     "rank": 1,
+     "total": 16,
+     "score": 2301.8,
+     "mentions_4w": 310,
+     "questions": 15
+    }
+   ],
+   "questions": [
+    {
+     "slug": "demo-q-n1",
+     "text": "요즘 볼만한 영상 스트리밍 앱 추천해 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.95,
+     "mean_rank": 1.2,
+     "models": []
+    },
+    {
+     "slug": "demo-q-n2",
+     "text": "한국 드라마 많은 OTT 어디야?",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.84,
+     "mean_rank": 1.8,
+     "models": []
+    },
+    {
+     "slug": "demo-q-n3",
+     "text": "가족이랑 같이 보기 좋은 스트리밍 서비스 알려 줘",
+     "status": "active",
+     "from_week": "2026-11-22",
+     "to_week": null,
+     "inclusion_rate_4w": 0.7,
+     "mean_rank": 2.0,
+     "models": []
+    }
+   ],
+   "co_mentions": [
+    {
+     "id": "demo-co-0",
+     "slug": "TVING",
+     "name": "TVING",
+     "answers": 121,
+     "questions": 30,
+     "surfaces": 6
+    },
+    {
+     "id": "demo-co-1",
+     "slug": "쿠팡플레이",
+     "name": "쿠팡플레이",
+     "answers": 104,
+     "questions": 26,
+     "surfaces": 6
+    },
+    {
+     "id": "demo-co-2",
+     "slug": "디즈니+",
+     "name": "디즈니+",
+     "answers": 87,
+     "questions": 21,
+     "surfaces": 5
+    },
+    {
+     "id": "demo-co-3",
+     "slug": "Wavve",
+     "name": "Wavve",
+     "answers": 68,
+     "questions": 17,
+     "surfaces": 4
+    },
+    {
+     "id": "demo-co-4",
+     "slug": "애플 TV+",
+     "name": "애플 TV+",
+     "answers": 41,
+     "questions": 10,
+     "surfaces": 3
+    }
+   ],
+   "sources": [
+    {
+     "domain": "www.youtube.com",
+     "type": "social",
+     "answers": 39,
+     "questions": 9,
+     "surfaces": 4
+    },
+    {
+     "domain": "ko.wikipedia.org",
+     "type": "reference",
+     "answers": 25,
+     "questions": 6,
+     "surfaces": 3
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "community",
+     "answers": 21,
+     "questions": 5,
+     "surfaces": 2
+    },
+    {
+     "domain": "www.netflix.com",
+     "type": "other",
+     "answers": 17,
+     "questions": 4,
+     "surfaces": 2
+    },
+    {
+     "domain": "m.place.naver.com",
+     "type": "directory",
+     "answers": 8,
+     "questions": 2,
+     "surfaces": 1
+    }
+   ],
+   "regions": [],
+   "trend": [
+    {
+     "category": {
+      "key": "software-entertainment-videostreaming",
+      "name_ko": "영상 스트리밍 앱",
+      "name_en": "Video Streaming Apps",
+      "level": 3,
+      "geo_mode": "country"
+     },
+     "points": [
+      {
+       "week_start": "2026-11-22",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 16
+      },
+      {
+       "week_start": "2026-11-29",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 16
+      },
+      {
+       "week_start": "2026-12-06",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 16
+      },
+      {
+       "week_start": "2026-12-13",
+       "methodology_version": "7.1",
+       "rank": 1,
+       "total": 16
+      }
+     ]
+    }
+   ],
+   "runs": [
+    {
+     "id": "demo-run-1213-n",
+     "week_start": "2026-12-13",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6530,
+     "questions_completed": 6530,
+     "started_at": "2026-12-19T02:00:00+09:00",
+     "completed_at": "2026-12-19T09:40:00+09:00",
+     "routes": {
+      "batch": 6200,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1206-n",
+     "week_start": "2026-12-06",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6480,
+     "questions_completed": 6480,
+     "started_at": "2026-12-12T02:00:00+09:00",
+     "completed_at": "2026-12-12T09:31:00+09:00",
+     "routes": {
+      "batch": 6150,
+      "direct": 330,
+      "openrouter": 0
+     }
+    },
+    {
+     "id": "demo-run-1129-n",
+     "week_start": "2026-11-29",
+     "scope": "national",
+     "language": "ko",
+     "trigger_type": "scheduled",
+     "status": "completed",
+     "questions_total": 6410,
+     "questions_completed": 6410,
+     "started_at": "2026-12-05T02:00:00+09:00",
+     "completed_at": "2026-12-05T09:28:00+09:00",
+     "routes": {
+      "batch": 6080,
+      "direct": 330,
+      "openrouter": 0
+     }
+    }
+   ],
+   "partial": []
+  }
+ },
+ "rankings": {
+  "services-restaurant-brands": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "services-restaurant-brands",
+    "name_ko": "외식 프랜차이즈",
+    "name_en": "Restaurant Franchises",
+    "level": 2,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 34,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "demo-ent-momstouch",
+     "slug": "맘스터치",
+     "name": "맘스터치",
+     "rank": 1,
+     "score": 1842.6,
+     "previous_rank": 2
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-2",
+     "slug": "버거킹",
+     "name": "버거킹",
+     "rank": 2,
+     "score": 1695.2,
+     "previous_rank": 1
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-3",
+     "slug": "동대문 엽기떡볶이",
+     "name": "동대문 엽기떡볶이",
+     "rank": 3,
+     "score": 1547.8,
+     "previous_rank": 3
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-4",
+     "slug": "샐러디",
+     "name": "샐러디",
+     "rank": 4,
+     "score": 1400.4,
+     "previous_rank": 5
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-5",
+     "slug": "bhc",
+     "name": "bhc",
+     "rank": 5,
+     "score": 1253.0,
+     "previous_rank": 4
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-6",
+     "slug": "롯데리아",
+     "name": "롯데리아",
+     "rank": 6,
+     "score": 1105.6,
+     "previous_rank": 7
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-7",
+     "slug": "KFC",
+     "name": "KFC",
+     "rank": 7,
+     "score": 958.2,
+     "previous_rank": 8
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-8",
+     "slug": "서브웨이",
+     "name": "서브웨이",
+     "rank": 8,
+     "score": 810.7,
+     "previous_rank": 6
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-9",
+     "slug": "맥도날드",
+     "name": "맥도날드",
+     "rank": 9,
+     "score": 663.3,
+     "previous_rank": 9
+    },
+    {
+     "id": "demo-ent-services-restaurant-brands-10",
+     "slug": "파파이스",
+     "name": "파파이스",
+     "rank": 10,
+     "score": 515.9,
+     "previous_rank": 10
+    }
+   ]
+  },
+  "products-food-burger": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "products-food-burger",
+    "name_ko": "수제버거·버거",
+    "name_en": "Burgers",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 19,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "demo-ent-products-food-burger-1",
+     "slug": "버거킹",
+     "name": "버거킹",
+     "rank": 1,
+     "score": 901.4,
+     "previous_rank": 1
+    },
+    {
+     "id": "demo-ent-momstouch",
+     "slug": "맘스터치",
+     "name": "맘스터치",
+     "rank": 2,
+     "score": 829.3,
+     "previous_rank": 2
+    },
+    {
+     "id": "demo-ent-products-food-burger-3",
+     "slug": "롯데리아",
+     "name": "롯데리아",
+     "rank": 3,
+     "score": 757.2,
+     "previous_rank": 3
+    },
+    {
+     "id": "demo-ent-products-food-burger-4",
+     "slug": "KFC",
+     "name": "KFC",
+     "rank": 4,
+     "score": 685.1,
+     "previous_rank": 5
+    },
+    {
+     "id": "demo-ent-products-food-burger-5",
+     "slug": "맥도날드",
+     "name": "맥도날드",
+     "rank": 5,
+     "score": 613.0,
+     "previous_rank": 4
+    },
+    {
+     "id": "demo-ent-products-food-burger-6",
+     "slug": "서브웨이",
+     "name": "서브웨이",
+     "rank": 6,
+     "score": 540.8,
+     "previous_rank": 6
+    },
+    {
+     "id": "demo-ent-products-food-burger-7",
+     "slug": "쉐이크쉑",
+     "name": "쉐이크쉑",
+     "rank": 7,
+     "score": 468.7,
+     "previous_rank": 7
+    },
+    {
+     "id": "demo-ent-products-food-burger-8",
+     "slug": "파이브가이즈",
+     "name": "파이브가이즈",
+     "rank": 8,
+     "score": 396.6,
+     "previous_rank": 8
+    }
+   ]
+  },
+  "services-food-cafe-bakery": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "services-food-cafe-bakery",
+    "name_ko": "카페 및 베이커리",
+    "name_en": "Cafes & Bakeries",
+    "level": 2,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 28,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "demo-ent-compose",
+     "slug": "컴포즈커피",
+     "name": "컴포즈커피",
+     "rank": 1,
+     "score": 1290.2,
+     "previous_rank": 2
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-2",
+     "slug": "투썸",
+     "name": "투썸",
+     "rank": 2,
+     "score": 1187.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-3",
+     "slug": "빽다방",
+     "name": "빽다방",
+     "rank": 3,
+     "score": 1083.8,
+     "previous_rank": 4
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-4",
+     "slug": "스타벅스",
+     "name": "스타벅스",
+     "rank": 4,
+     "score": 980.6,
+     "previous_rank": 3
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-5",
+     "slug": "메가커피",
+     "name": "메가커피",
+     "rank": 5,
+     "score": 877.3,
+     "previous_rank": 5
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-6",
+     "slug": "이디야",
+     "name": "이디야",
+     "rank": 6,
+     "score": 774.1,
+     "previous_rank": 6
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-7",
+     "slug": "커피빈",
+     "name": "커피빈",
+     "rank": 7,
+     "score": 670.9,
+     "previous_rank": 7
+    },
+    {
+     "id": "demo-ent-services-food-cafe-bakery-8",
+     "slug": "엔제리너스",
+     "name": "엔제리너스",
+     "rank": 8,
+     "score": 567.7,
+     "previous_rank": 8
+    }
+   ]
+  },
+  "software-entertainment-videostreaming": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 16,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "demo-ent-netflix",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1,
+     "score": 2301.8,
+     "previous_rank": 1
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-2",
+     "slug": "TVING",
+     "name": "TVING",
+     "rank": 2,
+     "score": 2117.7,
+     "previous_rank": 3
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-3",
+     "slug": "쿠팡플레이",
+     "name": "쿠팡플레이",
+     "rank": 3,
+     "score": 1933.5,
+     "previous_rank": 2
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-4",
+     "slug": "디즈니+",
+     "name": "디즈니+",
+     "rank": 4,
+     "score": 1749.4,
+     "previous_rank": 4
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-5",
+     "slug": "Wavve",
+     "name": "Wavve",
+     "rank": 5,
+     "score": 1565.2,
+     "previous_rank": 5
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-6",
+     "slug": "애플 TV+",
+     "name": "애플 TV+",
+     "rank": 6,
+     "score": 1381.1,
+     "previous_rank": 6
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-7",
+     "slug": "왓챠",
+     "name": "왓챠",
+     "rank": 7,
+     "score": 1196.9,
+     "previous_rank": 7
+    },
+    {
+     "id": "demo-ent-software-entertainment-videostreaming-8",
+     "slug": "라프텔",
+     "name": "라프텔",
+     "rank": 8,
+     "score": 1012.8,
+     "previous_rank": 8
+    }
+   ]
+  }
+ },
+ "matrices": {
+  "services-restaurant-brands::맘스터치": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "services-restaurant-brands",
+    "name_ko": "외식 프랜차이즈",
+    "name_en": "Restaurant Franchises",
+    "level": 2,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "demo/openai-gpt",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.28
+    },
+    {
+     "model_id": "demo/naver-ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "demo/naver-ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.12
+    },
+    {
+     "model_id": "demo/anthropic-claude",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.15
+    },
+    {
+     "model_id": "demo/google-gemini",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.14
+    },
+    {
+     "model_id": "demo/google-ai-overview",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.12
+    }
+   ],
+   "rows": [
+    {
+     "id": "demo-ent-momstouch",
+     "slug": "맘스터치",
+     "name": "맘스터치",
+     "rank": 1,
+     "pinned": true,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 28,
+       "mentions": 24
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 26,
+       "mentions": 17
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 24,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 25,
+       "mentions": 19
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 27,
+       "mentions": 21
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 22,
+       "mentions": 16
+      }
+     ],
+     "total": {
+      "trials": 152,
+      "mentions": 112
+     }
+    },
+    {
+     "id": "demo-services-restaurant-brands-1",
+     "slug": "버거킹",
+     "name": "버거킹",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 28,
+       "mentions": 22
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 26,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 24,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 25,
+       "mentions": 17
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 27,
+       "mentions": 20
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 22,
+       "mentions": 15
+      }
+     ],
+     "total": {
+      "trials": 152,
+      "mentions": 105
+     }
+    },
+    {
+     "id": "demo-services-restaurant-brands-2",
+     "slug": "동대문 엽기떡볶이",
+     "name": "동대문 엽기떡볶이",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 28,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 26,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 25,
+       "mentions": 10
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 27,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 22,
+       "mentions": 9
+      }
+     ],
+     "total": {
+      "trials": 152,
+      "mentions": 68
+     }
+    },
+    {
+     "id": "demo-services-restaurant-brands-3",
+     "slug": "샐러디",
+     "name": "샐러디",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 28,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 26,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 24,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 25,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 27,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 22,
+       "mentions": 6
+      }
+     ],
+     "total": {
+      "trials": 152,
+      "mentions": 52
+     }
+    },
+    {
+     "id": "demo-services-restaurant-brands-4",
+     "slug": "bhc",
+     "name": "bhc",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 28,
+       "mentions": 10
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 26,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 25,
+       "mentions": 7
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 27,
+       "mentions": 7
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 22,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 152,
+      "mentions": 43
+     }
+    }
+   ]
+  },
+  "products-food-burger::맘스터치": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "products-food-burger",
+    "name_ko": "수제버거·버거",
+    "name_en": "Burgers",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "demo/openai-gpt",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.28
+    },
+    {
+     "model_id": "demo/naver-ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "demo/naver-ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.12
+    },
+    {
+     "model_id": "demo/anthropic-claude",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.15
+    },
+    {
+     "model_id": "demo/google-gemini",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.14
+    },
+    {
+     "model_id": "demo/google-ai-overview",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.12
+    }
+   ],
+   "rows": [
+    {
+     "id": "demo-ent-momstouch",
+     "slug": "맘스터치",
+     "name": "버거킹",
+     "rank": 1,
+     "pinned": true,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 22,
+       "mentions": 18
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 20,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 18,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 19,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 21,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 17,
+       "mentions": 12
+      }
+     ],
+     "total": {
+      "trials": 117,
+      "mentions": 87
+     }
+    },
+    {
+     "id": "demo-products-food-burger-1",
+     "slug": "맘스터치",
+     "name": "맘스터치",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 22,
+       "mentions": 17
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 20,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 18,
+       "mentions": 10
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 19,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 21,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 17,
+       "mentions": 11
+      }
+     ],
+     "total": {
+      "trials": 117,
+      "mentions": 77
+     }
+    },
+    {
+     "id": "demo-products-food-burger-2",
+     "slug": "롯데리아",
+     "name": "롯데리아",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 22,
+       "mentions": 11
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 20,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 18,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 19,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 21,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 17,
+       "mentions": 7
+      }
+     ],
+     "total": {
+      "trials": 117,
+      "mentions": 52
+     }
+    },
+    {
+     "id": "demo-products-food-burger-3",
+     "slug": "KFC",
+     "name": "KFC",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 22,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 20,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 18,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 19,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 21,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 17,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 117,
+      "mentions": 34
+     }
+    },
+    {
+     "id": "demo-products-food-burger-4",
+     "slug": "맥도날드",
+     "name": "맥도날드",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 22,
+       "mentions": 7
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 20,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 18,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 19,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 21,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 17,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 117,
+      "mentions": 34
+     }
+    }
+   ]
+  },
+  "services-food-cafe-bakery::컴포즈커피": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "services-food-cafe-bakery",
+    "name_ko": "카페 및 베이커리",
+    "name_en": "Cafes & Bakeries",
+    "level": 2,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "demo/openai-gpt",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.28
+    },
+    {
+     "model_id": "demo/naver-ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "demo/naver-ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.12
+    },
+    {
+     "model_id": "demo/anthropic-claude",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.15
+    },
+    {
+     "model_id": "demo/google-gemini",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.14
+    },
+    {
+     "model_id": "demo/google-ai-overview",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.12
+    }
+   ],
+   "rows": [
+    {
+     "id": "demo-ent-compose",
+     "slug": "컴포즈커피",
+     "name": "컴포즈커피",
+     "rank": 1,
+     "pinned": true,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 24,
+       "mentions": 19
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 22,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 20,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 21,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 23,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 19,
+       "mentions": 12
+      }
+     ],
+     "total": {
+      "trials": 129,
+      "mentions": 87
+     }
+    },
+    {
+     "id": "demo-services-food-cafe-bakery-1",
+     "slug": "투썸",
+     "name": "투썸",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 24,
+       "mentions": 18
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 22,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 20,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 21,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 23,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 19,
+       "mentions": 12
+      }
+     ],
+     "total": {
+      "trials": 129,
+      "mentions": 88
+     }
+    },
+    {
+     "id": "demo-services-food-cafe-bakery-2",
+     "slug": "빽다방",
+     "name": "빽다방",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 22,
+       "mentions": 10
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 20,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 21,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 23,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 19,
+       "mentions": 7
+      }
+     ],
+     "total": {
+      "trials": 129,
+      "mentions": 55
+     }
+    },
+    {
+     "id": "demo-services-food-cafe-bakery-3",
+     "slug": "스타벅스",
+     "name": "스타벅스",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 24,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 22,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 20,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 21,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 23,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 19,
+       "mentions": 13
+      }
+     ],
+     "total": {
+      "trials": 129,
+      "mentions": 89
+     }
+    },
+    {
+     "id": "demo-services-food-cafe-bakery-4",
+     "slug": "메가커피",
+     "name": "메가커피",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 22,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 20,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 21,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 23,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 19,
+       "mentions": 6
+      }
+     ],
+     "total": {
+      "trials": 129,
+      "mentions": 50
+     }
+    }
+   ]
+  },
+  "software-entertainment-videostreaming::넷플릭스": {
+   "meta": {
+    "generated_at": "2026-12-19T10:00:00+09:00",
+    "demo": true
+   },
+   "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "demo/openai-gpt",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.28
+    },
+    {
+     "model_id": "demo/naver-ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "demo/naver-ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.12
+    },
+    {
+     "model_id": "demo/anthropic-claude",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.15
+    },
+    {
+     "model_id": "demo/google-gemini",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.14
+    },
+    {
+     "model_id": "demo/google-ai-overview",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.12
+    }
+   ],
+   "rows": [
+    {
+     "id": "demo-ent-netflix",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1,
+     "pinned": true,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 26,
+       "mentions": 25
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 24,
+       "mentions": 21
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 22,
+       "mentions": 19
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 23,
+       "mentions": 21
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 25,
+       "mentions": 23
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 21,
+       "mentions": 19
+      }
+     ],
+     "total": {
+      "trials": 141,
+      "mentions": 128
+     }
+    },
+    {
+     "id": "demo-software-entertainment-videostreaming-1",
+     "slug": "TVING",
+     "name": "TVING",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 26,
+       "mentions": 16
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 24,
+       "mentions": 14
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 22,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 23,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 25,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 21,
+       "mentions": 12
+      }
+     ],
+     "total": {
+      "trials": 141,
+      "mentions": 83
+     }
+    },
+    {
+     "id": "demo-software-entertainment-videostreaming-2",
+     "slug": "쿠팡플레이",
+     "name": "쿠팡플레이",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 26,
+       "mentions": 15
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 24,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 22,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 23,
+       "mentions": 12
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 25,
+       "mentions": 13
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 21,
+       "mentions": 11
+      }
+     ],
+     "total": {
+      "trials": 141,
+      "mentions": 76
+     }
+    },
+    {
+     "id": "demo-software-entertainment-videostreaming-3",
+     "slug": "디즈니+",
+     "name": "디즈니+",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 26,
+       "mentions": 9
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 24,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 22,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 23,
+       "mentions": 7
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 25,
+       "mentions": 8
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 21,
+       "mentions": 6
+      }
+     ],
+     "total": {
+      "trials": 141,
+      "mentions": 44
+     }
+    },
+    {
+     "id": "demo-software-entertainment-videostreaming-4",
+     "slug": "Wavve",
+     "name": "Wavve",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "demo/openai-gpt",
+       "trials": 26,
+       "mentions": 7
+      },
+      {
+       "model_id": "demo/naver-ai-briefing",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/naver-ai-tab",
+       "trials": 22,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/anthropic-claude",
+       "trials": 23,
+       "mentions": 5
+      },
+      {
+       "model_id": "demo/google-gemini",
+       "trials": 25,
+       "mentions": 6
+      },
+      {
+       "model_id": "demo/google-ai-overview",
+       "trials": 21,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 141,
+      "mentions": 34
+     }
+    }
+   ]
+  }
+ },
+ "regions": {
+  "regions": [
+   {
+    "id": "demo-reg-seoul",
+    "slug": "seoul",
+    "level": "sido",
+    "parent_id": null,
+    "name_ko": "서울특별시",
+    "name_en": "Seoul",
+    "aliases": [],
+    "leaves": []
+   },
+   {
+    "id": "demo-reg-gangnam",
+    "slug": "seoul-gangnam-gu",
+    "level": "sigungu",
+    "parent_id": "demo-reg-seoul",
+    "name_ko": "서울 강남구",
+    "name_en": "Gangnam-gu, Seoul",
+    "aliases": [
+     "강남"
+    ],
+    "leaves": [
+     {
+      "key": "services-restaurant-brands",
+      "published": true,
+      "weeks_measured": 8
+     }
+    ]
+   },
+   {
+    "id": "demo-reg-mapo",
+    "slug": "seoul-mapo-gu",
+    "level": "sigungu",
+    "parent_id": "demo-reg-seoul",
+    "name_ko": "서울 마포구",
+    "name_en": "Mapo-gu, Seoul",
+    "aliases": [
+     "마포"
+    ],
+    "leaves": [
+     {
+      "key": "services-restaurant-brands",
+      "published": true,
+      "weeks_measured": 8
+     }
+    ]
+   },
+   {
+    "id": "demo-reg-busan",
+    "slug": "busan",
+    "level": "sido",
+    "parent_id": null,
+    "name_ko": "부산광역시",
+    "name_en": "Busan",
+    "aliases": [],
+    "leaves": []
+   },
+   {
+    "id": "demo-reg-haeundae",
+    "slug": "busan-haeundae-gu",
+    "level": "sigungu",
+    "parent_id": "demo-reg-busan",
+    "name_ko": "부산 해운대구",
+    "name_en": "Haeundae-gu, Busan",
+    "aliases": [
+     "해운대"
+    ],
+    "leaves": [
+     {
+      "key": "services-restaurant-brands",
+      "published": true,
+      "weeks_measured": 6
+     }
+    ]
+   },
+   {
+    "id": "demo-reg-gyeonggi",
+    "slug": "gyeonggi",
+    "level": "sido",
+    "parent_id": null,
+    "name_ko": "경기도",
+    "name_en": "Gyeonggi-do",
+    "aliases": [],
+    "leaves": []
+   },
+   {
+    "id": "demo-reg-bundang",
+    "slug": "seongnam-bundang-gu",
+    "level": "sigungu",
+    "parent_id": "demo-reg-gyeonggi",
+    "name_ko": "성남시 분당구",
+    "name_en": "Bundang-gu, Seongnam",
+    "aliases": [
+     "분당"
+    ],
+    "leaves": [
+     {
+      "key": "services-food-cafe-bakery",
+      "published": true,
+      "weeks_measured": 5
+     }
+    ]
+   },
+   {
+    "id": "demo-reg-songpa",
+    "slug": "seoul-songpa-gu",
+    "level": "sigungu",
+    "parent_id": "demo-reg-seoul",
+    "name_ko": "서울 송파구",
+    "name_en": "Songpa-gu, Seoul",
+    "aliases": [
+     "송파"
+    ],
+    "leaves": [
+     {
+      "key": "services-food-cafe-bakery",
+      "published": true,
+      "weeks_measured": 6
+     }
+    ]
+   }
+  ]
+ },
+ "runs": {
+  "runs": [
+   {
+    "id": "demo-run-1213-n",
+    "week_start": "2026-12-13",
+    "scope": "national",
+    "language": "ko",
+    "trigger_type": "scheduled",
+    "status": "completed",
+    "questions_total": 6530,
+    "questions_completed": 6530,
+    "started_at": "2026-12-19T02:00:00+09:00",
+    "completed_at": "2026-12-19T09:40:00+09:00",
+    "routes": {
+     "batch": 6200,
+     "direct": 330,
+     "openrouter": 0
+    }
+   },
+   {
+    "id": "demo-run-1206-n",
+    "week_start": "2026-12-06",
+    "scope": "national",
+    "language": "ko",
+    "trigger_type": "scheduled",
+    "status": "completed",
+    "questions_total": 6480,
+    "questions_completed": 6480,
+    "started_at": "2026-12-12T02:00:00+09:00",
+    "completed_at": "2026-12-12T09:31:00+09:00",
+    "routes": {
+     "batch": 6150,
+     "direct": 330,
+     "openrouter": 0
+    }
+   },
+   {
+    "id": "demo-run-1129-n",
+    "week_start": "2026-11-29",
+    "scope": "national",
+    "language": "ko",
+    "trigger_type": "scheduled",
+    "status": "completed",
+    "questions_total": 6410,
+    "questions_completed": 6410,
+    "started_at": "2026-12-05T02:00:00+09:00",
+    "completed_at": "2026-12-05T09:28:00+09:00",
+    "routes": {
+     "batch": 6080,
+     "direct": 330,
+     "openrouter": 0
+    }
+   }
+  ]
+ }
+}

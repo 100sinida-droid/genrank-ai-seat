@@ -1,0 +1,13 @@
+# Vercel CLI link (local machine only)
+.vercel/
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.vercel
